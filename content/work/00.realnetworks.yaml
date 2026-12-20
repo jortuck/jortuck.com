@@ -1,0 +1,16 @@
+title: Development Operations Intern
+bullets:
+  - Built an automated CI/CD pipeline and internal management portal using Laravel and Vue to seamlessly deploy AI-generated applications.
+  - Orchestrated AWS CloudFormation, CodePipeline, EC2, and ECR to automate infrastructure provisioning, reducing fresh deployment times to 10 minutes and app updates to 2 minutes.
+  - Architected a secure, multi-tenant environment using isolated CloudFormation stacks, enabling deployed apps to safely access VPN-restricted computer vision and corporate licensing APIs.
+  - Migrated 3 production applications and their data to self-hosted Supabase database instances running on EC2.
+date: June 2026 - September 2026
+location: Seattle, WA
+company: RealNetworks
+skills:
+  - AWS
+  - CI/CD
+  - CloudFormation
+  - Laravel
+  - Supabase
+  - Vue
